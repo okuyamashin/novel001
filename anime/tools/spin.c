@@ -14,8 +14,11 @@ double u=(i-639.5)/f;
 x[i]=A*(.5+atan(u)/(2*M_PI))-.5;
 for(int j=0;j<H;j++)y[j][i]=B*(.5+atan((j-359.5)/f/sqrt(1+u*u))/M_PI)-.5;
 }
-for(int k=0;k<384;k++){
-double t=k/383.,a=.16,s=t<a?t*t/(2*a):t>1-a?1-a-(1-t)*(1-t)/(2*a):t-a/2;
+for(int k=0;k<480;k++){
+double t=k/479.,a=.30,u=fmin(t,1-t);
+// Integrate a raised cosine speed ramp at both ends.
+double s=u<a ? (u-a*sin(M_PI*u/a)/M_PI)/2 : u-a/2;
+if(t>.5)s=1-a-s;
 for(int i=0;i<W;i++){
 double q=x[i]+A*s/(1-a);int l=(int)q%A,r=(l+1)%A;double b=q-floor(q);
 for(int j=0;j<H;j++){
