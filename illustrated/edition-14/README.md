@@ -1,5 +1,7 @@
 # 星占い探偵ジェミー「昨日の月」第14版
 
+[挿絵を埋め込んだHTMLをダウンロード](https://github.com/okuyamashin/novel001/raw/refs/heads/main/illustrated/edition-14/gemmy.html)（保存してブラウザで開けます）
+
 ![表紙](../../images/edition-14.png)
 
 「先生、死んだ人の明日の運勢って、占えますか？」
