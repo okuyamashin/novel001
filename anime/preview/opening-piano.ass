@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Text,Noto Serif CJK JP,54,&H00E3F4FF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,0,0,2,20,20,24,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:01.33,Text,,0,0,0,,{\fad(100,60)}先生、
+Dialogue: 0,0:00:01.33,0:00:05.10,Text,,0,0,0,,{\fad(90,120)}死んだ人の明日の運勢って、占えますか？
+Dialogue: 0,0:00:05.52,0:00:07.90,Text,,0,0,0,,{\fad(100,100)}占ったことはありませんね。
+Dialogue: 0,0:00:07.92,0:00:11.62,Text,,0,0,0,,{\fad(90,100)}でも、生年月日がわかれば、できると思いますよ。
+Dialogue: 0,0:00:11.86,0:00:13.25,Text,,0,0,0,,{\fad(100,140)}よかった。
+Dialogue: 0,0:00:13.80,0:00:15.53,Text,,0,0,0,,{\fad(120,120)}姉なんです。
+Dialogue: 0,0:00:15.62,0:00:17.98,Text,,0,0,0,,{\fad(100,320)}先週、死んだんですけど。
